@@ -12,3 +12,11 @@ This class represents few algorithms that the user can use , we We'll expand on 
 *  TSP (List<Integer> targets) -This function get list of integer that are the key of targets the user want to stop on them in his way . the function will calculate the shorts path between them and return list of node_data she pass on the way to the final node_data .   
 *  copy() - This function create a copy for the Graph_Algo and return it.   
 
+***
+### Notice:
+* in the function "shortestPathDist(int src, int dest)" if the user will entered for both integer the same key the function will return 0. 
+* in the function "shortestPathDist(int src, int dest)" if the user will entered 2 nodes that aren't connected the function will return 999999999.
+* in the function "shortestPath(int src, int dest)" if the user will entered for both integer the same key the function will return the node himself.
+* in the function "shortestPath(int src, int dest)" if the user will entered 2 nodes that aren't connected the function will throws exception.  
+* in the function "TSP(List<Integer> targets)" if the user entered null list the function return null, if the user will entered list with only one node the function will return the node. 
+* in the function TSP(List<Integer> targets) - the realization of the algorithm isn't the most effective algorithm and in cases when the shortest path between the list of node that we get didn't start from the first node in the list the function won't return the shortest path between all the nodes.
