@@ -17,7 +17,11 @@ every Nodes have:
 * getInfo()- return the info of the node.
 * setInfo()- change the info of the node . 
 * getTag()-return the tag of the node.  
-* setTag(int t)- change the tag of the node.  
+* setTag(int t)- change the tag of the node.   
+
+### Notice:  
+* if the user will entered a node that is existent in the graph the previous node will erased and the node that they user entered will replace him .  
+
 
 
 
