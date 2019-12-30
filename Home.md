@@ -6,4 +6,4 @@ the nodes: 1,2,3,4,5.
 the edges: (1, 2, 3), (2, 5, 3), (3, 1, 4),(5, 3, 5),(2, 3, 9),  (4, 5, 1)  .  
 we will get the picture :   
  ![wiki picture graph](https://user-images.githubusercontent.com/57361588/71563087-a597c400-2a92-11ea-9bcb-94c5d4def59b.jpg)   
-the yellow point are the direction of the graph.
+for more information enter the match title in the right menu .
